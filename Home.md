@@ -7,4 +7,5 @@ Here we have a working showcase of the situation where we cast a single ray in t
 ![Raycasting in action - topdown view](http://i.imgur.com/MH50yYZ.png)
 
 Improved UI.
+
 ![Raycasting in action - improved UI](http://i.imgur.com/W3dHh4h.png)
