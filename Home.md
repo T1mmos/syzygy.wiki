@@ -9,3 +9,6 @@ Here we have a working showcase of the situation where we cast a single ray in t
 Improved UI.
 
 ![Raycasting in action - improved UI](http://i.imgur.com/W3dHh4h.png)
+
+Now with casting all N rays (in user space, so unrelated to horizontal resolution) in a defined FOV. Here the FOV is 90 degrees. Boundaries are shown by 2 white dots.
+![Raycasting in action - casting all rays in FOV](http://i.imgur.com/ephNpYS.png)
