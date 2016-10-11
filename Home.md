@@ -12,4 +12,4 @@ Improved UI.
 
 Now with casting all N rays (in user space, so unrelated to horizontal resolution) in a defined FOV. Here the FOV is 90 degrees and the number of casted rays is 64. The left and right boundary of this FOV are shown by 2 white dots.
 
-![Raycasting in action - casting all rays in FOV](http://i.imgur.com/ephNpYS.png)
+![Raycasting in action - casting all rays in FOV](http://i.imgur.com/ephNpYS.png)![Raycasting in action - casting all rays in FOV](http://i.imgur.com/SixspEK.png)
